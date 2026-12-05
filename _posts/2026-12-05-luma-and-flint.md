@@ -8,6 +8,7 @@ description: >-
   terminal. Flint lints, formats, and fixes your games and mods.
 image: /static/blog/2026_luma_flint/cover.png
 banner: /static/blog/2026_luma_flint/banner.png
+forum_topic: https://forum.luanti.org/viewtopic.php?t=32798
 ---
 
 We're announcing two new terminal tools to support developers and server owners. Luma allows you to install, update, and manage Luanti packages and worlds. Flint is a formatter and linter to help developers catch common mistakes and improve the quality of their games and mods.
