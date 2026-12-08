@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Announcing the Luanti Organization proposal"
-authors: [GreenXenith, siliconsniffer]
+authors: [the Luanti team]
 description: >-
   We are announcing our proposal to establish the Luanti Organization, providing
   a foundation for its continued growth!
@@ -15,7 +15,7 @@ From a one-man test to a platform used by hundreds of thousands, Luanti has grow
 
 Over 16 years ago, celeron55 created minetest-c55, marking the beginning of a long journey towards Luanti as it is today. As the number of contributors grew, so too did the number of tasks, ideas, and problems to address. The community and scope have continued to grow, while the standards and policies have struggled to keep up.
 
-Although Luanti is still sometimes regarded as a niche project, real-world evidence shows it serves a much broader audience whose needs are not yet fully met. Even back in 2013, celeron55 knew the project needed to scale and find direction[^1], long before Luanti grew this big. In his Wikinews interview in 2020, he discussed many of the existing challenges of managing a project this size and considered the future management of Luanti[^2].
+Although Luanti is still sometimes regarded as a niche project, real-world evidence shows it serves a much broader audience whose needs are not yet fully met. Even back in 2013, celeron55 knew the project needed to scale and find direction[^1], long before Luanti grew this big. In his Wikinews interview in 2020, he discussed many of the existing challenges of managing a project this size and considered the future management of Luanti[^2]. These discussions returned at FOSDEM 2026, where Luanti staff, led by GreenXenith, rubenwardy, and Zughy, began sketching out possible solutions. What started as a casual discussion over pizza evolved into almost a year of revisions and refinement.
 
 Today we are pleased to announce our proposal to establish the Luanti Organization and a formal framework for the project's governance and continued development! While we may consider forming a foundation in the future, our immediate focus is the organization and governance of the project itself.
 
