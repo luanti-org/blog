@@ -6,7 +6,7 @@ description: >-
   We are announcing our proposal to establish the Luanti Organization, providing
   a foundation for its continued growth!
 image: /static/blog/2026_org_proposal/cover.webp
-forum_topic: 
+forum_topic: https://forum.luanti.org/viewtopic.php?t=32799
 ---
 
 From a one-man test to a platform used by hundreds of thousands, Luanti has grown considerably in both community and scope. Today we are pleased to announce our proposal to establish the Luanti Organization, providing a foundation for its continued growth!
@@ -40,7 +40,7 @@ Please review:
 * The [Organization Charter](https://pad.luanti.org/bqBHwMD3R-SSrkvi80uaLg) for the governance framework and procedures.
 * The [Organizational Policies](https://pad.luanti.org/YIqyaNDSSLadQlob3zn30w) for the initial policies and goals.
 
-Share your feedback on the [forum](https://forum.luanti.org/), [Matrix](https://matrix.to/#/#minetest:tchncs.de), [Discord](https://discord.luanti.org/) (#server-feedback), or [Reddit](https://www.reddit.com/r/Luanti/).
+Share your feedback on the [forum](https://forum.luanti.org/viewtopic.php?t=32799), [Matrix](https://matrix.to/#/#minetest:tchncs.de), [Discord](https://discord.luanti.org/) (#server-feedback), or [Reddit](https://www.reddit.com/r/Luanti/).
 
 [^1]: [https://web.archive.org/web/20131223113227/http://c55.me/blog/?p=1491](https://web.archive.org/web/20131223113227/http://c55.me/blog/?p=1491)
 [^2]: [https://en.wikinews.org/wiki/Open_source_game_developer_Perttu_Ahola_talks_about_Minetest_with_Wikinews](https://en.wikinews.org/wiki/Open_source_game_developer_Perttu_Ahola_talks_about_Minetest_with_Wikinews)
