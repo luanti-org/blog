@@ -42,5 +42,5 @@ Please review:
 
 Share your feedback on the [forum](https://forum.luanti.org/), [Matrix](https://matrix.to/#/#minetest:tchncs.de), [Discord](https://discord.luanti.org/) (#server-feedback), or [Reddit](https://www.reddit.com/r/Luanti/).
 
-[^1]: https://web.archive.org/web/20131223113227/http://c55.me/blog/?p=1491
-[^2]: https://en.wikinews.org/wiki/Open_source_game_developer_Perttu_Ahola_talks_about_Minetest_with_Wikinews
+[^1]: [https://web.archive.org/web/20131223113227/http://c55.me/blog/?p=1491](https://web.archive.org/web/20131223113227/http://c55.me/blog/?p=1491)
+[^2]: [https://en.wikinews.org/wiki/Open_source_game_developer_Perttu_Ahola_talks_about_Minetest_with_Wikinews](https://en.wikinews.org/wiki/Open_source_game_developer_Perttu_Ahola_talks_about_Minetest_with_Wikinews)
