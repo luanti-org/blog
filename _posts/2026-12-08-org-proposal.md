@@ -17,7 +17,7 @@ Over 16 years ago, celeron55 created minetest-c55, marking the beginning of a lo
 
 Although Luanti is still sometimes regarded as a niche project, real-world evidence shows it serves a much broader audience whose needs are not yet fully met. Even back in 2013, celeron55 knew the project needed to scale and find direction[^1], long before Luanti grew this big. In his Wikinews interview in 2020, he discussed many of the existing challenges of managing a project this size and considered the future management of Luanti[^2]. These discussions returned at FOSDEM 2026, where Luanti staff, led by GreenXenith, rubenwardy, and Zughy, began sketching out possible solutions. What started as a casual discussion over pizza evolved into almost a year of revisions and refinement.
 
-Today we are pleased to announce our proposal to establish the Luanti Organization and a formal framework for the project's governance and continued development! While we may consider forming a legally-recognized foundation in the future, our immediate focus is an unincorporated organization and the governance of the project itself.
+Today we are pleased to announce our proposal to establish the Luanti Organization and a formal framework for the project's governance and continued development! As our focus is the governance of the project itself, we will start as an unincorporated organization, though we may consider forming a legally recognized foundation in the future.
 
 ## The Proposal
 
