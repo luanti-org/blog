@@ -23,7 +23,7 @@ Today we are pleased to announce our proposal to establish the Luanti Organizati
 
 The goal of the Luanti Organization is to empower the platform to grow and evolve consistently while reducing operational friction and burden. The proposal aims to implement just enough structure to develop a shared direction, unify the community, coordinate operations, and formalize existing groups and procedures (communications, docs, etc.).
 
-The full proposal, which can be read [here](https://pad.luanti.org/RC0vHZceRymz_eM7HS_2Kw), consists of three parts: it details the various challenges community members have faced as representatives of and contributors to the Luanti platform, provides a Charter and initial Policies to establish the Organization, and outlines the transition to the proposed structure.
+The full proposal, which can be read [here](https://pad.luanti.org/GNpAr9pUTtKFk60LeBGMAA), consists of three parts: it details the various challenges community members have faced as representatives of and contributors to the Luanti platform, provides a Charter and initial Policies to establish the Organization, and outlines the transition to the proposed structure.
 
 The Charter, which you can read [here](https://pad.luanti.org/bqBHwMD3R-SSrkvi80uaLg), establishes a framework for Teams to self-govern and address the evolving needs of Luanti. A staff-elected Board of Directors sets a shared direction through policy.
 
@@ -36,7 +36,7 @@ Before officially forming the Luanti Organization, we would like to hear from yo
 We don't expect this proposal to address every need of the project from the outset, nor is that its purpose. We *do* believe it provides the foundation Luanti needs to develop solutions itself, and hope you'll join us in shaping its future.
 
 Please review:
-* The [full proposal](https://pad.luanti.org/RC0vHZceRymz_eM7HS_2Kw#) for detailed reasoning, structure overview, and transition details.
+* The [full proposal](https://pad.luanti.org/GNpAr9pUTtKFk60LeBGMAA) for detailed reasoning, structure overview, and transition details.
 * The [Organization Charter](https://pad.luanti.org/bqBHwMD3R-SSrkvi80uaLg) for the governance framework and procedures.
 * The [Organizational Policies](https://pad.luanti.org/YIqyaNDSSLadQlob3zn30w) for the initial policies and goals.
 
