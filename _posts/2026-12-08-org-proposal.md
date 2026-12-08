@@ -31,7 +31,7 @@ The initial Organizational Policies, described [here](https://pad.luanti.org/YIq
 
 ## We want your feedback!
 
-Before officially forming the Luanti Organization, we would like to hear from you, the community. Are there any critical gaps in the Charter? Do the initial Organizational Policies provide a sufficient starting point?
+Before officially forming the Luanti Organization in 2027, we would like to hear from you, the community. Are there any critical gaps in the Charter? Do the initial Organizational Policies provide a sufficient starting point?
 
 We don't expect this proposal to address every need of the project from the outset, nor is that its purpose. We *do* believe it provides the foundation Luanti needs to develop solutions itself, and hope you'll join us in shaping its future.
 
@@ -40,7 +40,7 @@ Please review:
 * The [Organization Charter](https://pad.luanti.org/bqBHwMD3R-SSrkvi80uaLg) for the governance framework and procedures.
 * The [Organizational Policies](https://pad.luanti.org/YIqyaNDSSLadQlob3zn30w) for the initial policies and goals.
 
-Share your feedback on the [forum](https://forum.luanti.org/viewtopic.php?t=32799), [Matrix](https://matrix.to/#/#minetest:tchncs.de), [Discord](https://discord.luanti.org/) (#server-feedback), or [Reddit](https://www.reddit.com/r/Luanti/).
+Share your feedback on the [forum](https://forum.luanti.org/viewtopic.php?t=32799), [Matrix](https://matrix.to/#/#minetest:tchncs.de), [Discord](https://discord.luanti.org/) (#server-feedback), or [Reddit](https://www.reddit.com/r/Luanti/). Please raise outstanding issues by December 23, 2026 so we have adequate time to address them.
 
 [^1]: [https://web.archive.org/web/20131223113227/http://c55.me/blog/?p=1491](https://web.archive.org/web/20131223113227/http://c55.me/blog/?p=1491)
 [^2]: [https://en.wikinews.org/wiki/Open_source_game_developer_Perttu_Ahola_talks_about_Minetest_with_Wikinews](https://en.wikinews.org/wiki/Open_source_game_developer_Perttu_Ahola_talks_about_Minetest_with_Wikinews)
