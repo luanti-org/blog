@@ -4,12 +4,12 @@ title: "Announcing the Luanti Organization proposal"
 authors: [the Luanti team]
 description: >-
   We are announcing our proposal to establish the Luanti Organization, providing
-  a foundation for its continued growth!
+  a framework for its continued growth!
 image: /static/blog/2026_org_proposal/cover.webp
 forum_topic: https://forum.luanti.org/viewtopic.php?t=32799
 ---
 
-From a one-man test to a platform used by hundreds of thousands, Luanti has grown considerably in both community and scope. Today we are pleased to announce our proposal to establish the Luanti Organization, providing a foundation for its continued growth!
+From a one-man test to a platform used by hundreds of thousands, Luanti has grown considerably in both community and scope. Today we are pleased to announce our proposal to establish the Luanti Organization, providing a framework for its continued growth!
 
 <!-- more -->
 
